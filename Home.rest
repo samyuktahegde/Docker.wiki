@@ -19,6 +19,8 @@ yum update
 
 * If we are running under proxy then, add the following contents in /lib/systemd/system/docker.service::
 | Environment="HTTP_PROXY=http://xx.xx.xx.xx:yyyy/ HTTPS_PROXY=http://xx.xx.xx.xx:yyyy/"
+| Then restart docker,
+| systemctl restart docker 
 
 
 
