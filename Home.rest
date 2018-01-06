@@ -1,0 +1,21 @@
+Docker Setup
+------------
+* First run the command:
+yum update
+
+* Then create a file dockerrepo.repo in /etc/yum.repos.d/ with the following contents::
+| [dockerrepo]
+| name=Docker Repository 
+| baseurl=https://yum.dockerproject.org/repo/main/centos/7/
+| enabled=1 
+| gpgcheck=1
+| gpgkey=https://yum.dockerproject.org/gpg
+
+
+* The following steps commands need to be run to install docker::
+| yum install docker-engine::
+| systemctl enable docker.service::
+| systemctl start docker::
+
+
+
