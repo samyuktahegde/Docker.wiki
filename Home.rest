@@ -1,5 +1,5 @@
-Docker Setup
-------------
+Docker Setup on CentOS 7
+------------------------
 * First run the command:
 yum update
 
